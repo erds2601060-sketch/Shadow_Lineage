@@ -1,0 +1,68 @@
+import { QuestDef } from './types';
+
+export const QUESTS: QuestDef[] = [
+  {
+    id: 'q_first_blood',
+    title: 'Shadow Initiation',
+    description: 'Defeat 10 enemies in any 3D arena.',
+    target: 10,
+    statKey: 'kills',
+    rewards: { xp: 120, coins: 100, tokens: 1 },
+  },
+  {
+    id: 'q_first_summon',
+    title: 'Awaken Bloodline',
+    description: 'Summon a Lineage from the Lineages shrine.',
+    target: 1,
+    statKey: 'summons',
+    rewards: { xp: 150, coins: 120, tokens: 1 },
+  },
+  {
+    id: 'q_boss_slayer',
+    title: 'Warden Breaker',
+    description: 'Defeat your first arena Boss.',
+    target: 1,
+    statKey: 'bossKills',
+    rewards: { xp: 250, coins: 200, tokens: 2 },
+  },
+  {
+    id: 'q_level_10',
+    title: 'Rising Shinobi',
+    description: 'Reach Shinobi Level 10.',
+    target: 10,
+    statKey: 'level',
+    rewards: { xp: 350, coins: 250, tokens: 2 },
+  },
+  {
+    id: 'q_skills_6',
+    title: 'Jutsu Apprentice',
+    description: 'Unlock 6 different skills by leveling up.',
+    target: 6,
+    statKey: 'skillsUnlocked',
+    rewards: { xp: 400, coins: 300, tokens: 2 },
+  },
+  {
+    id: 'q_slay_50',
+    title: 'Phantom Reaper',
+    description: 'Defeat 50 enemies across the realms.',
+    target: 50,
+    statKey: 'kills',
+    rewards: { xp: 900, coins: 650, tokens: 3 },
+  },
+  {
+    id: 'q_boss_5',
+    title: 'Boss Hunter',
+    description: 'Defeat 5 arena Bosses.',
+    target: 5,
+    statKey: 'bossKills',
+    rewards: { xp: 1200, coins: 900, tokens: 4 },
+  },
+  {
+    id: 'q_level_30',
+    title: 'Shadow Master',
+    description: 'Reach Shinobi Level 30.',
+    target: 30,
+    statKey: 'level',
+    rewards: { xp: 2200, coins: 1500, tokens: 5 },
+  },
+];

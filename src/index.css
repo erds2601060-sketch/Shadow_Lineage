@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    background-color: #09090f;
+    color: #eae8f5;
+  }
+}
+
+.font-anime {
+  font-family: 'Bangers', Impact, sans-serif;
+  letter-spacing: 0.05em;
+}
+
+@keyframes float-up {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(0.85);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -14px) scale(1.12);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -44px) scale(0.95);
+  }
+}
+
+.damage-num {
+  animation: float-up 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes reveal-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.3) rotate(-18deg);
+    filter: blur(8px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.08) rotate(2deg);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.animate-reveal {
+  animation: reveal-pop 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.ninja-btn {
+  @apply relative overflow-hidden rounded-lg border border-purple-500/60 bg-gradient-to-b from-[#251f47] to-[#16132b] px-4 py-2 font-semibold text-white transition-all duration-150 hover:border-purple-400 hover:shadow-[0_0_16px_rgba(155,107,255,0.45)] active:scale-95 disabled:pointer-events-none disabled:opacity-40;
+}
+
+.ninja-panel {
+  @apply rounded-xl border border-[#282840] bg-[#141421]/95 shadow-lg backdrop-blur-sm;
+}
